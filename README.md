@@ -9,7 +9,7 @@
     geliştirilen, Streamlit tabanlı bir sınıflandırma uygulaması.a
   </p>
 
-  <a href="https://k-nn-demo.streamlit.app/">
+  <a href="https://k-nn-demo.streamlit.app/" target="_blank">
     <img src="https://img.shields.io/badge/Canl%C4%B1_Demoyu_A%C3%A7-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Canlı Demoyu Aç">
   </a>
 
